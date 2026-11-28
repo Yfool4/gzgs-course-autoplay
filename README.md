@@ -8,16 +8,16 @@
 ## 2、怎么使用
 ### 1、Edge拓展商店下载 **篡改猴** 插件
 
-### ![](assets\添加新脚本.png)
+### ![](assets/添加新脚本.png)
 ### 复制并粘贴[auto-next.user.js](auto-next.user.js)内的文本，保存并打开
 
-### ![](assets\效果图.png)
-### ![](assets\效果图2.png)
+### ![](assets/效果图.png)
+### ![](assets/效果图2.png)
 
 
 ### 2、打开管理拓展，打开开发者模式，加载解压缩的扩展，选择extension并添加，若出现下图则添加成功
 
-### ![](assets\效果图3.png)
+### ![](assets/效果图3.png)
 
 ### 详见[gzgs-auto-confirm](https://github.com/KSOWOVO/gzgs-auto-confirm)
 
